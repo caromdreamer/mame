@@ -246,4 +246,7 @@ void vsystem_spr_device::draw_sprites(uint16_t const *spriteram, int spriteram_b
 
 		offs+=inc;
 	}
+
+	// Drawing can be skipped during rollback. Keep saved scratch values independent of rendering.
+	m_curr_sprite = {};
 }
